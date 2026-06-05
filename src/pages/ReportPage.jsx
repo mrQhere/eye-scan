@@ -49,7 +49,7 @@ export default function ReportPage() {
     const patStr = scanResult.patient
       ? `\n👤 Patient: ${scanResult.patient.name} (Age ${scanResult.patient.age || '?'}, ${scanResult.patient.gender || '?'})` : '';
     const text = [
-      `🔬 *L99 Eye Scan — Clinical Diagnostic Report*`,
+      `🔬 *Eye Scanner — Clinical Diagnostic Report*`,
       ``,
       `*Diagnosis:* ${scanResult.diagnosis}`,
       `*Grade:* ${scanResult.severity_grade} — ${SEVERITY_LABELS[scanResult.severity_grade] || 'Unknown'}`,
@@ -68,7 +68,7 @@ export default function ReportPage() {
     ].filter(Boolean).join('\n');
 
     if (navigator.share) {
-      navigator.share({ title: 'L99 Eye Scan Report', text }).catch(console.error);
+      navigator.share({ title: 'Eye Scanner Report', text }).catch(console.error);
     } else {
       window.open(`https://wa.me/?text=${encodeURIComponent(text)}`, '_blank');
     }

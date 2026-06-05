@@ -29,7 +29,7 @@ export const useScanResult = () => useContext(ScanContext);
 
 export default function App() {
   const [operator, setOperator] = useState(() => {
-    const saved = localStorage.getItem('l99_operator');
+    const saved = localStorage.getItem('eye_scanner_operator');
     return saved ? JSON.parse(saved) : null;
   });
   const [sidebarOpen, setSidebarOpen] = useState(false);
@@ -92,12 +92,12 @@ export default function App() {
   const login = (id) => {
     const op = { id, ...OPERATORS[id] };
     setOperator(op);
-    localStorage.setItem('l99_operator', JSON.stringify(op));
+    localStorage.setItem('eye_scanner_operator', JSON.stringify(op));
   };
 
   const logout = () => {
     setOperator(null);
-    localStorage.removeItem('l99_operator');
+    localStorage.removeItem('eye_scanner_operator');
   };
 
   if (!operator) {

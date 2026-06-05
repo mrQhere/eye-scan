@@ -67,7 +67,7 @@ export default function HistoryPage() {
           <h1 className="page-title">Scan History</h1>
           <p className="page-subtitle">{scans.length} total scans</p>
         </div>
-        <button className="btn btn-secondary btn-sm" onClick={() => exportToCSV(scans, 'l99_scans.csv', SCAN_COLUMNS)}>
+        <button className="btn btn-secondary btn-sm" onClick={() => exportToCSV(scans, 'eye_scanner_scans.csv', SCAN_COLUMNS)}>
           <Download size={16} /> Export CSV
         </button>
       </div>

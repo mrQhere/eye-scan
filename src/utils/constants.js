@@ -1,4 +1,4 @@
-// ── L99 Constants ─────────────────────────────────────────
+// ── Eye Scanner Constants ─────────────────────────────────────────
 // Update these with your actual values after setup
 
 // Set to true for demo mode (simulated predictions without trained models)
@@ -23,7 +23,7 @@ export const OPERATORS = {
   },
   '007': { 
     password: 'admin1', 
-    name: 'L99 Master Executive', 
+    name: 'Eye Scanner Master Executive', 
     role: 'Clinical Lead / Admin',
     doctorName: 'Global AI Center',
     isMaster: true 

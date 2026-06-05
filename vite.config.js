@@ -9,8 +9,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'icons/*.png'],
       manifest: {
-        name: 'L99 — Ophthalmic Diagnostic System',
-        short_name: 'L99',
+        name: 'Eye Scanner — Ophthalmic Diagnostic System',
+        short_name: 'Eye Scanner',
         description: 'AI-powered retinal screening for diabetic retinopathy',
         theme_color: '#0a0a0f',
         background_color: '#0a0a0f',

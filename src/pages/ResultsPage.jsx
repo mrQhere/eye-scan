@@ -205,7 +205,7 @@ export default function ResultsPage() {
                 const qualStr = result.quality ? `\nImage Quality: ${result.quality.qualityWeight.toFixed(3)}` : '';
                 const patStr = result.patient ? `\n👤 Patient: ${result.patient.name} (Age ${result.patient.age || '?'}, ${result.patient.gender || '?'})` : '';
                 const text = [
-                  `🔬 *L99 Eye Scan — Diagnostic Result*`,
+                  `🔬 *Eye Scanner — Diagnostic Result*`,
                   ``,
                   `*Diagnosis:* ${result.diagnosis}`,
                   `*Classification:* ${SEVERITY_LABELS[result.severity_grade] || `Grade ${result.severity_grade}`}`,

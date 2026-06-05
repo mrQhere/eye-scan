@@ -45,10 +45,10 @@ export async function checkAggregation() {
  * Get or create a persistent client ID for this device.
  */
 function getClientId() {
-  let id = localStorage.getItem('l99_client_id');
+  let id = localStorage.getItem('eye_scanner_client_id');
   if (!id) {
     id = 'client_' + crypto.randomUUID();
-    localStorage.setItem('l99_client_id', id);
+    localStorage.setItem('eye_scanner_client_id', id);
   }
   return id;
 }

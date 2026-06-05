@@ -1,9 +1,9 @@
-# L99 User Manual
+# Eye Scanner User Manual
 
-Welcome to the L99 Ophthalmic Diagnostic System. This guide is designed for clinicians, field workers, and administrators operating the app in both connected hospitals and offline, rural environments.
+Welcome to the Eye Scanner Ophthalmic Diagnostic System. This guide is designed for clinicians, field workers, and administrators operating the app in both connected hospitals and offline, rural environments.
 
 ## 1. Initial Setup & Access
-L99 is deployed as a Progressive Web App (PWA). You do not need an app store to install it.
+Eye Scanner is deployed as a Progressive Web App (PWA). You do not need an app store to install it.
 1. Open the deployment URL on your mobile or tablet browser (Chrome/Safari).
 2. You will be prompted with **"Add to Home Screen"**. Accept this to install the app natively on your device.
 3. Once installed, it will function like a standard app and cache the necessary 30MB ONNX engine required for offline usage.

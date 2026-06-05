@@ -79,7 +79,7 @@ export default function PatientsPage() {
           <p className="page-subtitle">{patients.length} registered patients</p>
         </div>
         <div className="flex gap-8">
-          <button className="btn btn-secondary btn-sm" onClick={() => exportToCSV(patients, 'l99_patients.csv', PATIENT_COLUMNS)}>
+          <button className="btn btn-secondary btn-sm" onClick={() => exportToCSV(patients, 'eye_scanner_patients.csv', PATIENT_COLUMNS)}>
             <Download size={16} /> Export CSV
           </button>
           <button className="btn btn-primary btn-sm" onClick={() => setShowForm(!showForm)}>

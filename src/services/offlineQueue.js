@@ -1,6 +1,6 @@
 import { openDB } from 'idb';
 
-const DB_NAME = 'l99-offline';
+const DB_NAME = 'eye-scanner-offline';
 const DB_VERSION = 1;
 const STORE_QUEUE = 'offline-queue';
 const STORE_RESULTS = 'cached-results';

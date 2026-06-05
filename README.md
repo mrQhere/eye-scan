@@ -1,20 +1,20 @@
-# L99: Open Source Ophthalmic Diagnostic System 👁️
+# Eye Scanner: Open Source Ophthalmic Diagnostic System 👁️
 
-![L99 System Banner](public/docs/banner.png)
+![Eye Scanner System Banner](public/docs/banner.png)
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 
-**L99** is a dual-architecture, zero-infrastructure edge Progressive Web App (PWA) designed to democratize high-grade medical diagnostics. 
+**Eye Scanner** is a dual-architecture, zero-infrastructure edge Progressive Web App (PWA) designed to democratize high-grade medical diagnostics. 
 
 ## 🌍 The Mission
-I built L99 with a singular goal in mind: **to bring immediate, clinical-grade medical treatment to marginalized and deeply impoverished populations where hospitals do not exist.** 
+I built Eye Scanner with a singular goal in mind: **to bring immediate, clinical-grade medical treatment to marginalized and deeply impoverished populations where hospitals do not exist.** 
 
-In rural and underserved regions, the lack of immediate access to an ophthalmologist can mean the difference between sight and permanent blindness. L99 places a powerful diagnostic engine directly into the pockets of field workers, running entirely on consumer-grade mobile devices. It works entirely offline when internet connectivity is completely unavailable, ensuring that poor communities get immediate triage and intervention without relying on expensive, centralized medical infrastructure.
+In rural and underserved regions, the lack of immediate access to an ophthalmologist can mean the difference between sight and permanent blindness. Eye Scanner places a powerful diagnostic engine directly into the pockets of field workers, running entirely on consumer-grade mobile devices. It works entirely offline when internet connectivity is completely unavailable, ensuring that poor communities get immediate triage and intervention without relying on expensive, centralized medical infrastructure.
 
 ## 🧠 System Architecture
 
-L99 utilizes a deeply optimized split-architecture system that fluidly transitions between edge-compute and cloud-compute based on network availability.
+Eye Scanner utilizes a deeply optimized split-architecture system that fluidly transitions between edge-compute and cloud-compute based on network availability.
 
 ```mermaid
 graph TD
@@ -36,7 +36,7 @@ graph TD
 ```
 
 ### 1. The Offline Edge Engine (Browser-Native)
-When operating in remote areas with zero connectivity, L99 falls back to a locally cached **MobileNetV3** neural network.
+When operating in remote areas with zero connectivity, Eye Scanner falls back to a locally cached **MobileNetV3** neural network.
 * **ONNX Runtime Web**: Executed completely locally using WebAssembly (`.wasm`) and WebGL APIs to process images natively within the device's CPU/GPU.
 * **IndexedDB Offline Queue**: Scans taken offline are securely queued in the browser's IndexedDB. When connectivity is restored, the `is_offline: true` flagged records sync back to the master database.
 
@@ -51,7 +51,7 @@ When internet is restored, the PWA seamlessly transitions to a robust, serverles
 * **EXIF Parser**: Automatically reads focal length, ISO, and device manufacturer metrics to normalize inference weights.
 
 ### 4. Zero-Data-Leak Federated Learning 
-The architecture includes rudimentary hooks for Federated Learning. Rather than uploading heavy, privacy-violating patient images to centralized servers, L99 captures encrypted weight deltas which are aggregated periodically, meaning the model gets smarter globally while patient data never leaves the device locally.
+The architecture includes rudimentary hooks for Federated Learning. Rather than uploading heavy, privacy-violating patient images to centralized servers, Eye Scanner captures encrypted weight deltas which are aggregated periodically, meaning the model gets smarter globally while patient data never leaves the device locally.
 
 ## 🛠️ Tech Stack
 * **Frontend**: React.js, Vite, Vanilla CSS
@@ -74,8 +74,8 @@ For a deep dive into the technical challenges faced during development (Camera A
 ### Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/mrQhere/l99-pwa.git
-cd l99-pwa
+git clone https://github.com/mrQhere/eye-scanner-pwa.git
+cd eye-scanner-pwa
 ```
 2. Install dependencies:
 ```bash
@@ -95,7 +95,7 @@ npm run dev
 
 This software is released under the **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)** license.
 
-The mission of L99 is strictly humanitarian. You are free to fork this project, deploy it, and use it in your local communities. However, **you are strictly prohibited from using any part of this software, its models, or its architectures for commercial profit or monetization.**
+The mission of Eye Scanner is strictly humanitarian. You are free to fork this project, deploy it, and use it in your local communities. However, **you are strictly prohibited from using any part of this software, its models, or its architectures for commercial profit or monetization.**
 
 ---
 *Developed by mrQhere. For a world where healthcare has no borders.*
